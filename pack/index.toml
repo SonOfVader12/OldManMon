@@ -386,6 +386,11 @@ hash = "f03655541e578031e5a585debbcbb2c84de9014db48b9fa25299136afe1548ec"
 metafile = true
 
 [[files]]
+file = "mods/rrls.pw.toml"
+hash = "e0e8954bd3204bf98628ad33b0044dfc0bd1c8b8142e6a416f0b42c4aa2bc6ba"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "8302da862578554b012b2cfe58a3c1e75b514d09f94d842e7303be41a2157aeb"
 metafile = true
