@@ -441,11 +441,6 @@ hash = "66e1ed3e329e3ffa72a59acf74fae153157e6fb7d836afedb687b61ec2d8113a"
 metafile = true
 
 [[files]]
-file = "mods/tick-stasis.pw.toml"
-hash = "08f7763d759fb7778ae0560e8adf66e4721fc6d9e46802f51ecced02716bdef3"
-metafile = true
-
-[[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "437f142da53062e81dd84c796594e075d0993e88bd31e5b63232acd42bc4f39f"
 metafile = true
@@ -477,5 +472,5 @@ metafile = true
 
 [[files]]
 file = "world/datapacks/datapack.pw.toml"
-hash = "ab3f0628d7ba318ef581194692656be7da865ccf9ae0f504e945a23a2d1f38f0"
+hash = "dcbd9a4174601b2cf9c96987efcc98219082bef4785882d6b14682b3a30a9b28"
 metafile = true
