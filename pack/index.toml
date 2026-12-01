@@ -472,5 +472,5 @@ metafile = true
 
 [[files]]
 file = "world/datapacks/datapack.pw.toml"
-hash = "dcbd9a4174601b2cf9c96987efcc98219082bef4785882d6b14682b3a30a9b28"
+hash = "2b0f1333efb2ff8424f82c36b94c60dd8fdfa8dc6f5966a95e190c22e7dcc0d1"
 metafile = true

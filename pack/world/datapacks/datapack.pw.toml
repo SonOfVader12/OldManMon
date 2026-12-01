@@ -3,6 +3,6 @@ filename = "datapack.zip"
 side = "server"
 
 [download]
-url = "https://github.com/SonOfVader12/OldManMon/releases/download/v20261128-1121/datapack.zip"
+url = "https://github.com/SonOfVader12/OldManMon/releases/download/v20261130-1956/datapack.zip"
 hash-format = "sha256"
-hash = "e4dd5a740b8c71a0945aafe17bd7406df8c7aac35fb6bd07ff6b569921afc040"
+hash = "c50dd1c364c9e32e357ab2316be51c2ca6270a30f5a565e7ca85dbbdfb579176"
