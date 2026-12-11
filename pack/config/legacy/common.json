@@ -1,0 +1,11 @@
+{
+  "legacyAudio": true,
+  "legacyBlockProtection": true,
+  "legacyCombat": true,
+  "legacyLootTables": true,
+  "legacyMapBehavior": true,
+  "legacyMobInteractions": true,
+  "legacySwordBlocking": false,
+  "legacyWorldInteractions": true,
+  "squaredViewDistance": false
+}

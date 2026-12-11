@@ -1,6 +1,62 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/cobblemon-battle-extras-profiles.json"
+hash = "e3124701c503dc0aacdb121d91bae394fc5b757562eb02327f1c279e7036f3cf"
+
+[[files]]
+file = "config/cobblemon-battle-extras-server.json"
+hash = "6e3f0ed5aa64ae9843c1bb36c63f2122b726dc884d98f78d70dbbbde38c219f9"
+
+[[files]]
+file = "config/cobblemon-battle-extras.json"
+hash = "6eed57e068f16f102c7b2a85176a2f9859cc819f0cc574e70c59b501d7ea4cdd"
+
+[[files]]
+file = "config/cobblemon-battle-extras/profiles/profile-1.json"
+hash = "6eed57e068f16f102c7b2a85176a2f9859cc819f0cc574e70c59b501d7ea4cdd"
+
+[[files]]
+file = "config/cobblemon-battle-extras/profiles/profile-2.json"
+hash = "6eed57e068f16f102c7b2a85176a2f9859cc819f0cc574e70c59b501d7ea4cdd"
+
+[[files]]
+file = "config/cobblemon-controller.json"
+hash = "40051138a922817d47d7f613e102fbc83dcbef8fa7de8f81a933967f74f40459"
+
+[[files]]
+file = "config/cobblemon-detail-viewer.json"
+hash = "2b317ff59c02bc9f1aa1aee962d49dd06e1f408dfa94afd5830340d11d545b34"
+
+[[files]]
+file = "config/cobblemon/main.json"
+hash = "2a3718cdca8597748218f61d6efb73c51cdf59bcb450c2c7df3045c6c28e2d63"
+
+[[files]]
+file = "config/legacy-global-leaderboards-cache.json"
+hash = "14de6f644af39f6031b84cd675a8a0c8672c64b82155d80f3251d10a6a5cde6e"
+
+[[files]]
+file = "config/legacy/client_mixin.json"
+hash = "b87f97b466cd28a298998cd36ef501d2c466131d7fc2e92727eea33a903eb3de"
+
+[[files]]
+file = "config/legacy/client_options.json"
+hash = "14b2c2192d5b14e35124900e7b9a265d36889244fbb0d602d4673b96d49bd445"
+
+[[files]]
+file = "config/legacy/common.json"
+hash = "87c744e126b022adc3e3bf565aef5732fff1a59e1b6f9fc98edcaef5220858ba"
+
+[[files]]
+file = "config/legacy/common_mixin.json"
+hash = "8c3090d5ad28a65c7f946726318c7b578e9708cec49fc2eee99f746780e002bf"
+
+[[files]]
+file = "config/legacy/global_packs.json"
+hash = "bd92402ded0d7432327ee73edefb1a5117f3f8114725fb58e121d066d28645e4"
+
+[[files]]
 file = "config/paxi/datapacks/cobblemon-spawn-filter-gen-1-kanto.pw.toml"
 hash = "20cf091eb2d129c5362338214abceadc2196e1e95ea773a365ff3128e29bf2c7"
 metafile = true
@@ -459,6 +515,11 @@ metafile = true
 file = "mods/yungs-api.pw.toml"
 hash = "b30757f7f10735b8eb53112494685bf9e5934d8df8729472f2827e1aa2197949"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "3fd1b80a7fbe4a7fd290c7c543827d8aa46d3251d3e61b0736e52c2b0541b086"
+preserve = true
 
 [[files]]
 file = "world/datapacks/datapack.pw.toml"

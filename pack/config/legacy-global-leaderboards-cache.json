@@ -1,0 +1,1139 @@
+{
+  "formatVersion": 1,
+  "playerUuid": "ca5eac69-efa7-4865-96a5-f544423305c6",
+  "playerName": "SonOfVader12",
+  "updatedAt": 1796955285256,
+  "lastSyncHash": "",
+  "lastSyncAt": 0,
+  "boards": {
+    "legacy|legacy.menu.leaderboard.travelling.normal": {
+      "providerId": "legacy",
+      "boardId": "legacy.menu.leaderboard.travelling.normal",
+      "displayNameKey": "legacy.menu.leaderboard.travelling.normal",
+      "fetchedAt": 1796955001381,
+      "aroundFetchedAt": 0,
+      "topFetchedAt": 1796955001381,
+      "totalEntries": 7053,
+      "aroundEntries": [],
+      "topEntries": [
+        {
+          "rank": 1,
+          "playerUuid": "cbac639c-3bc1-48f1-a184-5e32055275f7",
+          "playerName": "maya_froglegs",
+          "totalScore": 93626921,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1519799,
+            "minecraft:custom|minecraft:walk_one_cm": 76957630,
+            "minecraft:custom|minecraft:minecart_one_cm": 10586442,
+            "minecraft:custom|minecraft:fall_one_cm": 4563050
+          }
+        },
+        {
+          "rank": 2,
+          "playerUuid": "2fdcd46d-4a84-482b-93a8-1e8d2bc018a0",
+          "playerName": "gensogreatstfire",
+          "totalScore": 66044746,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 954491,
+            "minecraft:custom|minecraft:walk_one_cm": 60788306,
+            "minecraft:custom|minecraft:minecart_one_cm": 968302,
+            "minecraft:custom|minecraft:fall_one_cm": 3333647
+          }
+        },
+        {
+          "rank": 3,
+          "playerUuid": "6ea8499f-13f4-4a73-87d4-d0ec32ab5fa3",
+          "playerName": "KJW09",
+          "totalScore": 63560272,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 4877807,
+            "minecraft:custom|minecraft:boat_one_cm": 10612986,
+            "minecraft:custom|minecraft:walk_one_cm": 48069479
+          }
+        },
+        {
+          "rank": 4,
+          "playerUuid": "f685ecc6-6a0d-4e58-a4bb-71098bdcdeee",
+          "playerName": "UnerringCanoe47",
+          "totalScore": 63479088,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 10279198,
+            "minecraft:custom|minecraft:boat_one_cm": 2189232,
+            "minecraft:custom|minecraft:walk_one_cm": 51010658
+          }
+        },
+        {
+          "rank": 5,
+          "playerUuid": "e5c907be-988e-40bd-aae3-edee34c0407d",
+          "playerName": "RickyTrailerPark",
+          "totalScore": 51892945,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 4459527,
+            "minecraft:custom|minecraft:minecart_one_cm": 15313042,
+            "minecraft:custom|minecraft:walk_one_cm": 31480767,
+            "minecraft:custom|minecraft:boat_one_cm": 639609
+          }
+        },
+        {
+          "rank": 6,
+          "playerUuid": "18518ef9-75ee-4424-986c-5f5169d0766e",
+          "playerName": "LostIn_____Space",
+          "totalScore": 49207583,
+          "statValues": {
+            "minecraft:custom|minecraft:minecart_one_cm": 1348,
+            "minecraft:custom|minecraft:walk_one_cm": 38769802,
+            "minecraft:custom|minecraft:boat_one_cm": 7853689,
+            "minecraft:custom|minecraft:fall_one_cm": 2582744
+          }
+        },
+        {
+          "rank": 7,
+          "playerUuid": "95da7122-c373-4a40-b4c2-a12bfb8f268a",
+          "playerName": "Dipfish18",
+          "totalScore": 46177959,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 7280217,
+            "minecraft:custom|minecraft:walk_one_cm": 35708061,
+            "minecraft:custom|minecraft:minecart_one_cm": 1017663,
+            "minecraft:custom|minecraft:fall_one_cm": 2172018
+          }
+        },
+        {
+          "rank": 8,
+          "playerUuid": "782ff48b-65a6-38b6-b3d2-43f4d4689932",
+          "playerName": "ScallywagRage",
+          "totalScore": 45570026,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 35674736,
+            "minecraft:custom|minecraft:boat_one_cm": 7281254,
+            "minecraft:custom|minecraft:fall_one_cm": 2614036
+          }
+        },
+        {
+          "rank": 9,
+          "playerUuid": "443b8e85-4bd3-4629-b4a8-b440bcac80a6",
+          "playerName": "Hickelberryfin",
+          "totalScore": 40717118,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 40705779,
+            "minecraft:custom|minecraft:fall_one_cm": 11339
+          }
+        },
+        {
+          "rank": 10,
+          "playerUuid": "772e71aa-6bb6-40e8-a215-f0d32832710e",
+          "playerName": "Albert_Softie",
+          "totalScore": 40610676,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 3365026,
+            "minecraft:custom|minecraft:fall_one_cm": 1076705,
+            "minecraft:custom|minecraft:walk_one_cm": 36168945
+          }
+        },
+        {
+          "rank": 11,
+          "playerUuid": "3eede2a4-60f4-42be-95b8-dc2c4ad40edf",
+          "playerName": "neyou_takeshi",
+          "totalScore": 39512169,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 2448277,
+            "minecraft:custom|minecraft:minecart_one_cm": 170844,
+            "minecraft:custom|minecraft:walk_one_cm": 36124946,
+            "minecraft:custom|minecraft:boat_one_cm": 768102
+          }
+        },
+        {
+          "rank": 12,
+          "playerUuid": "a88f8b53-a016-476c-8d4c-e99a554aec73",
+          "playerName": "chivisnotdead",
+          "totalScore": 37515015,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 2609764,
+            "minecraft:custom|minecraft:boat_one_cm": 3520363,
+            "minecraft:custom|minecraft:walk_one_cm": 31384888
+          }
+        },
+        {
+          "rank": 13,
+          "playerUuid": "e183ae3c-446f-3167-8ca0-09340734e944",
+          "playerName": "Sari",
+          "totalScore": 35024090,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 5756444,
+            "minecraft:custom|minecraft:minecart_one_cm": 40,
+            "minecraft:custom|minecraft:walk_one_cm": 28692393,
+            "minecraft:custom|minecraft:boat_one_cm": 575213
+          }
+        },
+        {
+          "rank": 14,
+          "playerUuid": "2da1268b-4ba6-4e01-94f5-985653eb7228",
+          "playerName": "AdmiralCherry74",
+          "totalScore": 33629382,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 26713546,
+            "minecraft:custom|minecraft:boat_one_cm": 3201715,
+            "minecraft:custom|minecraft:fall_one_cm": 1447010,
+            "minecraft:custom|minecraft:minecart_one_cm": 2267111
+          }
+        },
+        {
+          "rank": 15,
+          "playerUuid": "37ee2f58-6840-450c-ade0-171b2fa4a5d9",
+          "playerName": "Bogdan404",
+          "totalScore": 32486796,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 27075786,
+            "minecraft:custom|minecraft:fall_one_cm": 2359114,
+            "minecraft:custom|minecraft:boat_one_cm": 3051896
+          }
+        },
+        {
+          "rank": 16,
+          "playerUuid": "743c653f-5ddb-4344-8db0-a7220cc25dd3",
+          "playerName": "Cjnator38",
+          "totalScore": 31421196,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 1275461,
+            "minecraft:custom|minecraft:boat_one_cm": 164464,
+            "minecraft:custom|minecraft:walk_one_cm": 29981271
+          }
+        },
+        {
+          "rank": 17,
+          "playerUuid": "2e9877ee-2b0c-4323-a163-47069c0ecc14",
+          "playerName": "M0LLYM0M0",
+          "totalScore": 30853270,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 19586945,
+            "minecraft:custom|minecraft:fall_one_cm": 1681263,
+            "minecraft:custom|minecraft:boat_one_cm": 9585062
+          }
+        },
+        {
+          "rank": 18,
+          "playerUuid": "696b1e5c-66ec-4cf9-8dca-095dd9eb97d5",
+          "playerName": "AlondraPandita",
+          "totalScore": 29628792,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 1004291,
+            "minecraft:custom|minecraft:minecart_one_cm": 10777753,
+            "minecraft:custom|minecraft:walk_one_cm": 17846748
+          }
+        },
+        {
+          "rank": 19,
+          "playerUuid": "dd76e798-f31d-48f1-bc9e-90a05013e5fe",
+          "playerName": "Siraj_6611",
+          "totalScore": 26483694,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 2258811,
+            "minecraft:custom|minecraft:boat_one_cm": 6280228,
+            "minecraft:custom|minecraft:walk_one_cm": 17944655
+          }
+        },
+        {
+          "rank": 20,
+          "playerUuid": "84ce37a6-5488-4b85-ba80-df13cfc357a2",
+          "playerName": "RagnarokMoki",
+          "totalScore": 26459725,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 18568517,
+            "minecraft:custom|minecraft:minecart_one_cm": 3414,
+            "minecraft:custom|minecraft:fall_one_cm": 7887794
+          }
+        },
+        {
+          "rank": 21,
+          "playerUuid": "a9ffd718-779c-4105-b8ff-be6f61fda56d",
+          "playerName": "MineMast21",
+          "totalScore": 24423168,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 22630214,
+            "minecraft:custom|minecraft:fall_one_cm": 999894,
+            "minecraft:custom|minecraft:boat_one_cm": 793060
+          }
+        },
+        {
+          "rank": 22,
+          "playerUuid": "dc3a851a-4550-4cdb-be67-3d199ef5c476",
+          "playerName": "WhiteDrof",
+          "totalScore": 24006592,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 3694334,
+            "minecraft:custom|minecraft:walk_one_cm": 20176875,
+            "minecraft:custom|minecraft:boat_one_cm": 135383
+          }
+        },
+        {
+          "rank": 23,
+          "playerUuid": "cf5d69ec-7e42-4ec4-b256-0114c497f89a",
+          "playerName": "ShionFumo",
+          "totalScore": 24004470,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 18593022,
+            "minecraft:custom|minecraft:boat_one_cm": 2180549,
+            "minecraft:custom|minecraft:fall_one_cm": 3230899
+          }
+        },
+        {
+          "rank": 24,
+          "playerUuid": "08211ec5-2485-4cd3-9dbf-940584003305",
+          "playerName": "Noobflixer",
+          "totalScore": 23638667,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 301870,
+            "minecraft:custom|minecraft:minecart_one_cm": 1441629,
+            "minecraft:custom|minecraft:walk_one_cm": 13689828,
+            "minecraft:custom|minecraft:boat_one_cm": 8205340
+          }
+        },
+        {
+          "rank": 25,
+          "playerUuid": "5520a159-416c-4d46-83a0-07b86547c1fa",
+          "playerName": "youmiteru",
+          "totalScore": 23583491,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 1500964,
+            "minecraft:custom|minecraft:walk_one_cm": 22057306,
+            "minecraft:custom|minecraft:boat_one_cm": 25221
+          }
+        },
+        {
+          "rank": 26,
+          "playerUuid": "f0c016b0-2085-4c18-a33c-30c42b35d112",
+          "playerName": "elijjajangmyeon",
+          "totalScore": 21940519,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 314661,
+            "minecraft:custom|minecraft:boat_one_cm": 383108,
+            "minecraft:custom|minecraft:walk_one_cm": 21242750
+          }
+        },
+        {
+          "rank": 27,
+          "playerUuid": "9064353c-2d78-4737-a6f6-5ccb472508a9",
+          "playerName": "col110",
+          "totalScore": 21876417,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1525461,
+            "minecraft:custom|minecraft:walk_one_cm": 18670752,
+            "minecraft:custom|minecraft:fall_one_cm": 1680204
+          }
+        },
+        {
+          "rank": 28,
+          "playerUuid": "10cd707f-7c2e-4085-acce-37b752b0f454",
+          "playerName": "MaskThePask",
+          "totalScore": 20505292,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 18106602,
+            "minecraft:custom|minecraft:fall_one_cm": 1659159,
+            "minecraft:custom|minecraft:boat_one_cm": 739531
+          }
+        },
+        {
+          "rank": 29,
+          "playerUuid": "10dc26ae-d203-4120-8281-29fbfa90e476",
+          "playerName": "williambeaver69",
+          "totalScore": 20458220,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 34484,
+            "minecraft:custom|minecraft:fall_one_cm": 897361,
+            "minecraft:custom|minecraft:walk_one_cm": 19526375
+          }
+        },
+        {
+          "rank": 30,
+          "playerUuid": "8db38a2d-7a4a-48fb-8f41-b1b18c3f9b63",
+          "playerName": "Estralical",
+          "totalScore": 20263263,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 558676,
+            "minecraft:custom|minecraft:fall_one_cm": 4241838,
+            "minecraft:custom|minecraft:walk_one_cm": 15462749
+          }
+        },
+        {
+          "rank": 31,
+          "playerUuid": "e37dc1a2-d1af-4da7-89f5-fefd9c86f31c",
+          "playerName": "JJ",
+          "totalScore": 20242095,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1265568,
+            "minecraft:custom|minecraft:fall_one_cm": 977570,
+            "minecraft:custom|minecraft:walk_one_cm": 17998957
+          }
+        },
+        {
+          "rank": 32,
+          "playerUuid": "cf171449-d63e-4814-8392-e28f24908989",
+          "playerName": "Sp00ky5097",
+          "totalScore": 19434381,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 18296653,
+            "minecraft:custom|minecraft:boat_one_cm": 451005,
+            "minecraft:custom|minecraft:fall_one_cm": 686723
+          }
+        },
+        {
+          "rank": 33,
+          "playerUuid": "d89ed703-a18c-4567-ae42-b1422b47e915",
+          "playerName": "GKwastaken",
+          "totalScore": 18401933,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 13502748,
+            "minecraft:custom|minecraft:boat_one_cm": 150306,
+            "minecraft:custom|minecraft:fall_one_cm": 4748879
+          }
+        },
+        {
+          "rank": 34,
+          "playerUuid": "2f2b8644-38e4-4b7b-a401-df34cc19b46a",
+          "playerName": "Compl3x_Slay3r",
+          "totalScore": 18332816,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 349303,
+            "minecraft:custom|minecraft:fall_one_cm": 1137809,
+            "minecraft:custom|minecraft:walk_one_cm": 16845704
+          }
+        },
+        {
+          "rank": 35,
+          "playerUuid": "43940ce6-f884-4974-aa42-0e6e92cecb98",
+          "playerName": "TheGh0zt25",
+          "totalScore": 18017375,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1631371,
+            "minecraft:custom|minecraft:fall_one_cm": 729088,
+            "minecraft:custom|minecraft:walk_one_cm": 15656916
+          }
+        },
+        {
+          "rank": 36,
+          "playerUuid": "59dac41d-d3d5-479d-83d6-64d298247213",
+          "playerName": "Ch3rr7Stuff",
+          "totalScore": 17424462,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 11355774,
+            "minecraft:custom|minecraft:boat_one_cm": 5406127,
+            "minecraft:custom|minecraft:fall_one_cm": 662561
+          }
+        },
+        {
+          "rank": 37,
+          "playerUuid": "7bdcf2e6-1863-4a9f-af96-09e1c77f0f5a",
+          "playerName": "MomMagnet",
+          "totalScore": 17365028,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 2176433,
+            "minecraft:custom|minecraft:fall_one_cm": 854232,
+            "minecraft:custom|minecraft:minecart_one_cm": 343823,
+            "minecraft:custom|minecraft:walk_one_cm": 13990540
+          }
+        },
+        {
+          "rank": 38,
+          "playerUuid": "cb2b0c9a-8da5-4a65-be23-68d35e9defe5",
+          "playerName": "TripOff",
+          "totalScore": 16025552,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 14552882,
+            "minecraft:custom|minecraft:boat_one_cm": 1252084,
+            "minecraft:custom|minecraft:fall_one_cm": 220586
+          }
+        },
+        {
+          "rank": 39,
+          "playerUuid": "83021657-7cb7-3bcf-83d2-dfbfa4c051e0",
+          "playerName": "brandon35463",
+          "totalScore": 15957885,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 13792767,
+            "minecraft:custom|minecraft:boat_one_cm": 1310618,
+            "minecraft:custom|minecraft:fall_one_cm": 854500
+          }
+        },
+        {
+          "rank": 40,
+          "playerUuid": "b9165416-8c15-49d8-baab-2e6b5c1d3018",
+          "playerName": "ThePicklePatch",
+          "totalScore": 15306690,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 868041,
+            "minecraft:custom|minecraft:minecart_one_cm": 117310,
+            "minecraft:custom|minecraft:walk_one_cm": 13991522,
+            "minecraft:custom|minecraft:boat_one_cm": 329817
+          }
+        },
+        {
+          "rank": 41,
+          "playerUuid": "8f83ae12-bde7-4df0-bb1f-1b1ecdfa7bba",
+          "playerName": "PostingToasters",
+          "totalScore": 15102446,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 121327,
+            "minecraft:custom|minecraft:walk_one_cm": 13541442,
+            "minecraft:custom|minecraft:fall_one_cm": 1439677
+          }
+        },
+        {
+          "rank": 42,
+          "playerUuid": "6bf5063f-7e98-4434-9287-c688f62daaca",
+          "playerName": "notParzival",
+          "totalScore": 14877142,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 510090,
+            "minecraft:custom|minecraft:minecart_one_cm": 1408448,
+            "minecraft:custom|minecraft:walk_one_cm": 12666289,
+            "minecraft:custom|minecraft:boat_one_cm": 292315
+          }
+        },
+        {
+          "rank": 43,
+          "playerUuid": "bf9374f6-1f85-4dbe-a170-fca7969db70d",
+          "playerName": "BlockBoomslang",
+          "totalScore": 14642796,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 143840,
+            "minecraft:custom|minecraft:fall_one_cm": 952665,
+            "minecraft:custom|minecraft:walk_one_cm": 13546291
+          }
+        },
+        {
+          "rank": 44,
+          "playerUuid": "118dd786-fcf8-4dcd-a679-644922053c6d",
+          "playerName": "ProbablyAnEgirl",
+          "totalScore": 14483297,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 897534,
+            "minecraft:custom|minecraft:boat_one_cm": 732062,
+            "minecraft:custom|minecraft:walk_one_cm": 12853701
+          }
+        },
+        {
+          "rank": 45,
+          "playerUuid": "28c50202-546d-4cd1-89bc-0dd7b50b8dca",
+          "playerName": "PrincessJackieYT",
+          "totalScore": 14029991,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 12973479,
+            "minecraft:custom|minecraft:fall_one_cm": 987830,
+            "minecraft:custom|minecraft:boat_one_cm": 68682
+          }
+        },
+        {
+          "rank": 46,
+          "playerUuid": "e1985308-f223-434f-85f3-16ec0354da1d",
+          "playerName": "Jackahhmelon",
+          "totalScore": 13483595,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 12586877,
+            "minecraft:custom|minecraft:boat_one_cm": 742436,
+            "minecraft:custom|minecraft:fall_one_cm": 154282
+          }
+        },
+        {
+          "rank": 47,
+          "playerUuid": "b8c3aa23-6ac0-49a9-b7e7-5f84350cc9a7",
+          "playerName": "BloxoTheFloof",
+          "totalScore": 13335385,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 8141342,
+            "minecraft:custom|minecraft:boat_one_cm": 4637687,
+            "minecraft:custom|minecraft:fall_one_cm": 556356
+          }
+        },
+        {
+          "rank": 48,
+          "playerUuid": "0ac17a43-83d5-427d-9fe9-d46b048585cd",
+          "playerName": "windowsvista101",
+          "totalScore": 13144406,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1874853,
+            "minecraft:custom|minecraft:walk_one_cm": 11032150,
+            "minecraft:custom|minecraft:fall_one_cm": 237403
+          }
+        },
+        {
+          "rank": 49,
+          "playerUuid": "c0d615fc-9987-4cea-bc79-a0e1c9aab67a",
+          "playerName": "pogshiba",
+          "totalScore": 13027042,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 261051,
+            "minecraft:custom|minecraft:walk_one_cm": 8390646,
+            "minecraft:custom|minecraft:minecart_one_cm": 3399277,
+            "minecraft:custom|minecraft:fall_one_cm": 976068
+          }
+        },
+        {
+          "rank": 50,
+          "playerUuid": "d4120765-23cd-47a6-924c-a4700ab54d44",
+          "playerName": "slepyboii",
+          "totalScore": 12870491,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 11838336,
+            "minecraft:custom|minecraft:minecart_one_cm": 295025,
+            "minecraft:custom|minecraft:fall_one_cm": 737130
+          }
+        },
+        {
+          "rank": 51,
+          "playerUuid": "02380c7c-5164-4f37-a0c6-291369094afd",
+          "playerName": "crafter_b22",
+          "totalScore": 12058917,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 271037,
+            "minecraft:custom|minecraft:walk_one_cm": 9188022,
+            "minecraft:custom|minecraft:boat_one_cm": 2599858
+          }
+        },
+        {
+          "rank": 52,
+          "playerUuid": "9262f59e-3393-439d-be26-d37e750c6d1c",
+          "playerName": "shokuu_",
+          "totalScore": 11961936,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 1295471,
+            "minecraft:custom|minecraft:boat_one_cm": 2831654,
+            "minecraft:custom|minecraft:walk_one_cm": 7834811
+          }
+        },
+        {
+          "rank": 53,
+          "playerUuid": "3199c0ce-8b78-4f1c-9c8e-b7d9a9c6f1bc",
+          "playerName": "Horgimizer",
+          "totalScore": 11949258,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 11224563,
+            "minecraft:custom|minecraft:boat_one_cm": 160409,
+            "minecraft:custom|minecraft:fall_one_cm": 564286
+          }
+        },
+        {
+          "rank": 54,
+          "playerUuid": "9f14dab2-6441-401c-b2ea-d3c9b77ad736",
+          "playerName": "Toddles_Alex",
+          "totalScore": 11868480,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1450414,
+            "minecraft:custom|minecraft:fall_one_cm": 1788372,
+            "minecraft:custom|minecraft:minecart_one_cm": 1031318,
+            "minecraft:custom|minecraft:walk_one_cm": 7598376
+          }
+        },
+        {
+          "rank": 55,
+          "playerUuid": "26aa8b7d-8ff8-46ce-abac-2e48e832d3fa",
+          "playerName": "Cesar_Vidz",
+          "totalScore": 11639490,
+          "statValues": {
+            "minecraft:custom|minecraft:minecart_one_cm": 717186,
+            "minecraft:custom|minecraft:walk_one_cm": 6975362,
+            "minecraft:custom|minecraft:boat_one_cm": 3316772,
+            "minecraft:custom|minecraft:fall_one_cm": 630170
+          }
+        },
+        {
+          "rank": 56,
+          "playerUuid": "500f1014-4097-4041-af36-21d6f00e55c0",
+          "playerName": "matty_423",
+          "totalScore": 11507990,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 10508508,
+            "minecraft:custom|minecraft:minecart_one_cm": 503808,
+            "minecraft:custom|minecraft:fall_one_cm": 495674
+          }
+        },
+        {
+          "rank": 57,
+          "playerUuid": "4ffce517-a0e3-41eb-8d23-28506bfdb8ef",
+          "playerName": "NOxWARHEADS",
+          "totalScore": 11363361,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 385766,
+            "minecraft:custom|minecraft:fall_one_cm": 931021,
+            "minecraft:custom|minecraft:walk_one_cm": 10046574
+          }
+        },
+        {
+          "rank": 58,
+          "playerUuid": "9c5cec50-8cf4-48d8-8bc0-ae9f5705db9a",
+          "playerName": "trashsouls",
+          "totalScore": 11285130,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 162890,
+            "minecraft:custom|minecraft:walk_one_cm": 8700001,
+            "minecraft:custom|minecraft:boat_one_cm": 2422239
+          }
+        },
+        {
+          "rank": 59,
+          "playerUuid": "86ef32fa-646d-4eef-9c9f-cad1ee196b25",
+          "playerName": "GraphicsCard_",
+          "totalScore": 11154500,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7935949,
+            "minecraft:custom|minecraft:fall_one_cm": 740885,
+            "minecraft:custom|minecraft:boat_one_cm": 2477666
+          }
+        },
+        {
+          "rank": 60,
+          "playerUuid": "7b3d08b0-a5ab-4e5b-b4df-ac79b5612043",
+          "playerName": "RockNRyeKindaGuy",
+          "totalScore": 11125141,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 211155,
+            "minecraft:custom|minecraft:boat_one_cm": 817042,
+            "minecraft:custom|minecraft:walk_one_cm": 10096944
+          }
+        },
+        {
+          "rank": 61,
+          "playerUuid": "a07aa122-f5ae-4142-9acd-fe56a1701aac",
+          "playerName": "Oiste",
+          "totalScore": 10984775,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 10347873,
+            "minecraft:custom|minecraft:boat_one_cm": 3300,
+            "minecraft:custom|minecraft:fall_one_cm": 633602
+          }
+        },
+        {
+          "rank": 62,
+          "playerUuid": "3cf7afb9-ed65-451c-be66-8a73445a054a",
+          "playerName": "MisterSugarNips",
+          "totalScore": 10897794,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 406988,
+            "minecraft:custom|minecraft:boat_one_cm": 43074,
+            "minecraft:custom|minecraft:walk_one_cm": 10447732
+          }
+        },
+        {
+          "rank": 63,
+          "playerUuid": "7932f494-8660-458c-9f15-542cc2eb9278",
+          "playerName": "FelixBand",
+          "totalScore": 10827943,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 536301,
+            "minecraft:custom|minecraft:fall_one_cm": 930858,
+            "minecraft:custom|minecraft:walk_one_cm": 9360784
+          }
+        },
+        {
+          "rank": 64,
+          "playerUuid": "9595fedc-46ca-4062-9e10-9132b11f88aa",
+          "playerName": "EternaDash",
+          "totalScore": 10583366,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 2521536,
+            "minecraft:custom|minecraft:fall_one_cm": 1306961,
+            "minecraft:custom|minecraft:walk_one_cm": 6754869
+          }
+        },
+        {
+          "rank": 65,
+          "playerUuid": "4641fa7f-87b4-4cbd-b914-d73b87e502e6",
+          "playerName": "stressOut000",
+          "totalScore": 10322325,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 396540,
+            "minecraft:custom|minecraft:fall_one_cm": 254772,
+            "minecraft:custom|minecraft:walk_one_cm": 9671013
+          }
+        },
+        {
+          "rank": 66,
+          "playerUuid": "800cc0be-5b6f-46c0-80d3-4235696ab564",
+          "playerName": "Egidus",
+          "totalScore": 9856219,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7648106,
+            "minecraft:custom|minecraft:boat_one_cm": 968985,
+            "minecraft:custom|minecraft:fall_one_cm": 1239128
+          }
+        },
+        {
+          "rank": 67,
+          "playerUuid": "03cf92b5-42ac-463e-b5ee-a2ce5506f786",
+          "playerName": "CaptianKaiot",
+          "totalScore": 9812852,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 2634177,
+            "minecraft:custom|minecraft:fall_one_cm": 635673,
+            "minecraft:custom|minecraft:walk_one_cm": 6543002
+          }
+        },
+        {
+          "rank": 68,
+          "playerUuid": "40b95bdc-bd09-435d-bda7-80f8477acfc3",
+          "playerName": "Focsiiih",
+          "totalScore": 9688524,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 6263400,
+            "minecraft:custom|minecraft:fall_one_cm": 975850,
+            "minecraft:custom|minecraft:boat_one_cm": 2449274
+          }
+        },
+        {
+          "rank": 69,
+          "playerUuid": "93cafea1-1cd8-46ef-b7d1-fdc39d19f1a5",
+          "playerName": "Piggzoi",
+          "totalScore": 9595320,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 520641,
+            "minecraft:custom|minecraft:walk_one_cm": 9074679
+          }
+        },
+        {
+          "rank": 70,
+          "playerUuid": "aabe64b6-56ff-4e58-bb51-f1b7ace72f44",
+          "playerName": "Chast3r",
+          "totalScore": 9325060,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7809415,
+            "minecraft:custom|minecraft:fall_one_cm": 1496591,
+            "minecraft:custom|minecraft:minecart_one_cm": 19054
+          }
+        },
+        {
+          "rank": 71,
+          "playerUuid": "65485590-6f7d-4299-b400-b1e3ac76d0fd",
+          "playerName": "jobo35",
+          "totalScore": 9293492,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 5529229,
+            "minecraft:custom|minecraft:fall_one_cm": 1109297,
+            "minecraft:custom|minecraft:boat_one_cm": 2654966
+          }
+        },
+        {
+          "rank": 72,
+          "playerUuid": "ecb300d7-31ab-4eed-8acc-eb8a3638ee89",
+          "playerName": "edenbanquito",
+          "totalScore": 9235669,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 8143045,
+            "minecraft:custom|minecraft:fall_one_cm": 1092624
+          }
+        },
+        {
+          "rank": 73,
+          "playerUuid": "d3088256-a945-38ce-b493-5cf95ad3bf06",
+          "playerName": "niicespiice",
+          "totalScore": 9199153,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 8372400,
+            "minecraft:custom|minecraft:boat_one_cm": 326341,
+            "minecraft:custom|minecraft:fall_one_cm": 500412
+          }
+        },
+        {
+          "rank": 74,
+          "playerUuid": "7956e1d6-cb6a-37fe-80e8-7b57c7206014",
+          "playerName": "fenix",
+          "totalScore": 9054834,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 8542642,
+            "minecraft:custom|minecraft:boat_one_cm": 125718,
+            "minecraft:custom|minecraft:fall_one_cm": 386474
+          }
+        },
+        {
+          "rank": 75,
+          "playerUuid": "274d2b6d-4cc4-4d39-b058-77e35db1ba77",
+          "playerName": "The_VALUE",
+          "totalScore": 8903316,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1089943,
+            "minecraft:custom|minecraft:walk_one_cm": 7493787,
+            "minecraft:custom|minecraft:fall_one_cm": 319586
+          }
+        },
+        {
+          "rank": 76,
+          "playerUuid": "ada75ace-06fe-3cb7-a541-d35eae559bcb",
+          "playerName": "Turban",
+          "totalScore": 8899444,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1039750,
+            "minecraft:custom|minecraft:walk_one_cm": 7359661,
+            "minecraft:custom|minecraft:minecart_one_cm": 4288,
+            "minecraft:custom|minecraft:fall_one_cm": 495745
+          }
+        },
+        {
+          "rank": 77,
+          "playerUuid": "8371aa3c-fb19-41cd-91d7-aafa086b9674",
+          "playerName": "LeafiDev",
+          "totalScore": 8797279,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 904626,
+            "minecraft:custom|minecraft:minecart_one_cm": 690946,
+            "minecraft:custom|minecraft:walk_one_cm": 7201707
+          }
+        },
+        {
+          "rank": 78,
+          "playerUuid": "445c4b53-bd6b-409d-8916-cc0cebab68b2",
+          "playerName": "mexikor",
+          "totalScore": 8665942,
+          "statValues": {
+            "minecraft:custom|minecraft:minecart_one_cm": 202977,
+            "minecraft:custom|minecraft:fall_one_cm": 1211962,
+            "minecraft:custom|minecraft:boat_one_cm": 321329,
+            "minecraft:custom|minecraft:walk_one_cm": 6929674
+          }
+        },
+        {
+          "rank": 79,
+          "playerUuid": "a43f1248-c27a-497c-8807-6440bbab72e2",
+          "playerName": "DUDE_MAN01",
+          "totalScore": 8617667,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 819877,
+            "minecraft:custom|minecraft:boat_one_cm": 2036580,
+            "minecraft:custom|minecraft:walk_one_cm": 5761210
+          }
+        },
+        {
+          "rank": 80,
+          "playerUuid": "18e6440a-531d-42ea-b821-3b9cb526d939",
+          "playerName": "MootlightIV",
+          "totalScore": 8593651,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 854079,
+            "minecraft:custom|minecraft:fall_one_cm": 652961,
+            "minecraft:custom|minecraft:walk_one_cm": 7086611
+          }
+        },
+        {
+          "rank": 81,
+          "playerUuid": "b0bcf7c2-e09c-4230-98f2-ec4a9133dc03",
+          "playerName": "BugNotFound_",
+          "totalScore": 8567845,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7552392,
+            "minecraft:custom|minecraft:fall_one_cm": 487696,
+            "minecraft:custom|minecraft:boat_one_cm": 527757
+          }
+        },
+        {
+          "rank": 82,
+          "playerUuid": "429cc58b-00e3-4a7a-91b4-4f10413a9ceb",
+          "playerName": "andalol",
+          "totalScore": 8383878,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 583107,
+            "minecraft:custom|minecraft:walk_one_cm": 7213171,
+            "minecraft:custom|minecraft:boat_one_cm": 587600
+          }
+        },
+        {
+          "rank": 83,
+          "playerUuid": "97b3485c-9752-4bb2-a6b7-877ab3a42b41",
+          "playerName": "AurumRadius",
+          "totalScore": 8353622,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7892048,
+            "minecraft:custom|minecraft:fall_one_cm": 461574
+          }
+        },
+        {
+          "rank": 84,
+          "playerUuid": "562dbcb4-e503-440c-b89d-bb62c1c775ac",
+          "playerName": "Cashcooper101",
+          "totalScore": 8348903,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 3975532,
+            "minecraft:custom|minecraft:minecart_one_cm": 678916,
+            "minecraft:custom|minecraft:fall_one_cm": 1249503,
+            "minecraft:custom|minecraft:boat_one_cm": 2444952
+          }
+        },
+        {
+          "rank": 85,
+          "playerUuid": "d5ba8967-f3eb-46d7-9e26-d95ecd04fd9b",
+          "playerName": "2aloy",
+          "totalScore": 8309221,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7290290,
+            "minecraft:custom|minecraft:boat_one_cm": 241164,
+            "minecraft:custom|minecraft:fall_one_cm": 777767
+          }
+        },
+        {
+          "rank": 86,
+          "playerUuid": "922edb91-ff3e-49b1-b99c-252f5f124a5f",
+          "playerName": "IndigoWendigo_",
+          "totalScore": 8303541,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7821640,
+            "minecraft:custom|minecraft:boat_one_cm": 127566,
+            "minecraft:custom|minecraft:fall_one_cm": 354335
+          }
+        },
+        {
+          "rank": 87,
+          "playerUuid": "87ea72bf-3b47-467c-97ad-a2fd69fdb384",
+          "playerName": "CantSleep86",
+          "totalScore": 8301497,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 1678267,
+            "minecraft:custom|minecraft:fall_one_cm": 520242,
+            "minecraft:custom|minecraft:walk_one_cm": 6102988
+          }
+        },
+        {
+          "rank": 88,
+          "playerUuid": "d20d2aaa-4691-38a9-a4e2-e0b098a2e27a",
+          "playerName": "jalfonso12",
+          "totalScore": 8236069,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 2049407,
+            "minecraft:custom|minecraft:walk_one_cm": 5340743,
+            "minecraft:custom|minecraft:boat_one_cm": 845919
+          }
+        },
+        {
+          "rank": 89,
+          "playerUuid": "146dc3ce-8cd6-4eba-8816-9578534179f1",
+          "playerName": "lootattic",
+          "totalScore": 8213122,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 574518,
+            "minecraft:custom|minecraft:fall_one_cm": 926613,
+            "minecraft:custom|minecraft:walk_one_cm": 6711991
+          }
+        },
+        {
+          "rank": 90,
+          "playerUuid": "2e5c6b84-089e-450c-93ee-e43d2f3fd180",
+          "playerName": "DanPops",
+          "totalScore": 8152380,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7290612,
+            "minecraft:custom|minecraft:boat_one_cm": 517850,
+            "minecraft:custom|minecraft:fall_one_cm": 343918
+          }
+        },
+        {
+          "rank": 91,
+          "playerUuid": "5c757067-f8b6-426d-ac4e-808fe802b80f",
+          "playerName": "NathanLimaBR942",
+          "totalScore": 8107112,
+          "statValues": {
+            "minecraft:custom|minecraft:minecart_one_cm": 50055,
+            "minecraft:custom|minecraft:fall_one_cm": 606821,
+            "minecraft:custom|minecraft:boat_one_cm": 252873,
+            "minecraft:custom|minecraft:walk_one_cm": 7197363
+          }
+        },
+        {
+          "rank": 92,
+          "playerUuid": "c7f5b074-12e4-37c4-8878-bb1c7fe9fd48",
+          "playerName": "pivnoy_magnat",
+          "totalScore": 8001378,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 153747,
+            "minecraft:custom|minecraft:walk_one_cm": 7049862,
+            "minecraft:custom|minecraft:minecart_one_cm": 677240,
+            "minecraft:custom|minecraft:fall_one_cm": 120529
+          }
+        },
+        {
+          "rank": 93,
+          "playerUuid": "0cb72ac3-d2bf-4cea-b55d-9230c5a6832c",
+          "playerName": "LTA2",
+          "totalScore": 7893593,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7226353,
+            "minecraft:custom|minecraft:minecart_one_cm": 8123,
+            "minecraft:custom|minecraft:fall_one_cm": 659117
+          }
+        },
+        {
+          "rank": 94,
+          "playerUuid": "f6048e2a-9200-406d-9921-134ed9008b72",
+          "playerName": "nekochi1",
+          "totalScore": 7841713,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 519120,
+            "minecraft:custom|minecraft:minecart_one_cm": 1050063,
+            "minecraft:custom|minecraft:walk_one_cm": 4344738,
+            "minecraft:custom|minecraft:boat_one_cm": 1927792
+          }
+        },
+        {
+          "rank": 95,
+          "playerUuid": "10a98cd2-3885-44c7-8ac2-4ed66fd2c330",
+          "playerName": "Rayomcquen9969",
+          "totalScore": 7579400,
+          "statValues": {
+            "minecraft:custom|minecraft:boat_one_cm": 622929,
+            "minecraft:custom|minecraft:fall_one_cm": 851008,
+            "minecraft:custom|minecraft:walk_one_cm": 6105463
+          }
+        },
+        {
+          "rank": 96,
+          "playerUuid": "97a7329a-2bc0-4840-a73a-675157a541b2",
+          "playerName": "TheRidiculousR",
+          "totalScore": 7443672,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 73209,
+            "minecraft:custom|minecraft:walk_one_cm": 5991772,
+            "minecraft:custom|minecraft:boat_one_cm": 1378691
+          }
+        },
+        {
+          "rank": 97,
+          "playerUuid": "85035d39-9023-4b5f-aa9f-1de7cf970ee1",
+          "playerName": "steve567896",
+          "totalScore": 7415676,
+          "statValues": {
+            "minecraft:custom|minecraft:fall_one_cm": 486990,
+            "minecraft:custom|minecraft:boat_one_cm": 1544179,
+            "minecraft:custom|minecraft:walk_one_cm": 5384507
+          }
+        },
+        {
+          "rank": 98,
+          "playerUuid": "2610644b-9654-4199-9dd2-f92d8e425008",
+          "playerName": "Phil_Eggtree",
+          "totalScore": 7388653,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 5222208,
+            "minecraft:custom|minecraft:boat_one_cm": 457567,
+            "minecraft:custom|minecraft:fall_one_cm": 1708878
+          }
+        },
+        {
+          "rank": 99,
+          "playerUuid": "65263284-199b-4408-89fb-840934b339ef",
+          "playerName": "WildOneFan9999",
+          "totalScore": 7376044,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 7049434,
+            "minecraft:custom|minecraft:boat_one_cm": 34369,
+            "minecraft:custom|minecraft:fall_one_cm": 292241
+          }
+        },
+        {
+          "rank": 100,
+          "playerUuid": "85e5c519-a9c4-45f1-8eb5-6d94c0535420",
+          "playerName": "xanndro",
+          "totalScore": 7261008,
+          "statValues": {
+            "minecraft:custom|minecraft:walk_one_cm": 6417642,
+            "minecraft:custom|minecraft:boat_one_cm": 456397,
+            "minecraft:custom|minecraft:fall_one_cm": 386969
+          }
+        }
+      ]
+    }
+  }
+}
