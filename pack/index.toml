@@ -151,6 +151,11 @@ hash = "4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb"
 metafile = true
 
 [[files]]
+file = "mods/control-flex.pw.toml"
+hash = "ec2b4c64c58c38cc539d3bd2b61d8a98d85f4c4dd2a8bc862a312b20828a1b34"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "eecdc8127f69c74ff55fd183d1f1d7d5ef3e714d73845a239fe9e086147a67b1"
 metafile = true
@@ -158,11 +163,6 @@ metafile = true
 [[files]]
 file = "mods/coroutil.pw.toml"
 hash = "363b6a77d7f7802a58aecd51e932745b0ab663a5810a681b654e2f3584ac11b1"
-metafile = true
-
-[[files]]
-file = "mods/crash-assistant.pw.toml"
-hash = "80ee1d38ad30728520c1d65fdb17d396da6e7f9b0ae8506b74e5ca1a97ab49d5"
 metafile = true
 
 [[files]]
@@ -178,11 +178,6 @@ metafile = true
 [[files]]
 file = "mods/debugify.pw.toml"
 hash = "dfb4f7eea39308946f2da968590da7bf1b8af3c01bfdecbb5e059fbded12027f"
-metafile = true
-
-[[files]]
-file = "mods/default-options.pw.toml"
-hash = "dd17d79aae1c76edd58a5c8e51951da43acd431872a9c7c8fde82f327f0865a4"
 metafile = true
 
 [[files]]
@@ -396,11 +391,6 @@ hash = "26a06bacc278a6541cdf6a1301210167031cf2398fa3467df7e5b87092afe37f"
 metafile = true
 
 [[files]]
-file = "mods/show-my-world.pw.toml"
-hash = "9083ad60c15471105ceb655a422f8f5a40cb3f288cd382b46fa971c9190ebc3d"
-metafile = true
-
-[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "e0a1d9bf5386206f3c652c9d422405519110de7c4ab7f9271f4cb355b785e6ae"
 metafile = true
@@ -463,11 +453,6 @@ metafile = true
 [[files]]
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "ec15f6beff0499d5784e5ca8863f9e2772e8a5f3501d07f471b7b8bdf6655277"
-metafile = true
-
-[[files]]
-file = "mods/world.pw.toml"
-hash = "83f16d07fea8a5ae147d4512254eca595b040b53b2fd3337d66dbe4688928530"
 metafile = true
 
 [[files]]
