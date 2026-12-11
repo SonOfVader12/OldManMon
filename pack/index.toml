@@ -151,11 +151,6 @@ hash = "4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb"
 metafile = true
 
 [[files]]
-file = "mods/control-flex.pw.toml"
-hash = "ec2b4c64c58c38cc539d3bd2b61d8a98d85f4c4dd2a8bc862a312b20828a1b34"
-metafile = true
-
-[[files]]
 file = "mods/controlling.pw.toml"
 hash = "eecdc8127f69c74ff55fd183d1f1d7d5ef3e714d73845a239fe9e086147a67b1"
 metafile = true
