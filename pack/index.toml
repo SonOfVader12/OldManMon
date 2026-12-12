@@ -427,6 +427,11 @@ hash = "989cde9caba6f1b61aae36f9048725335a8da1d90ad33dc57a58ef3c04d6858b"
 metafile = true
 
 [[files]]
+file = "mods/repo-heads.pw.toml"
+hash = "9a3bfde1a02992720bade1262be3ea3bbf88a7872a71198c014d6b8da555eef7"
+metafile = true
+
+[[files]]
 file = "mods/roadweaver.pw.toml"
 hash = "f03655541e578031e5a585debbcbb2c84de9014db48b9fa25299136afe1548ec"
 metafile = true
