@@ -487,11 +487,6 @@ hash = "66e1ed3e329e3ffa72a59acf74fae153157e6fb7d836afedb687b61ec2d8113a"
 metafile = true
 
 [[files]]
-file = "mods/travelersbackpack.pw.toml"
-hash = "437f142da53062e81dd84c796594e075d0993e88bd31e5b63232acd42bc4f39f"
-metafile = true
-
-[[files]]
 file = "mods/waystones.pw.toml"
 hash = "90af0ef891cfeb34d82498cfa71943a63e883fc6f961896ebb10ca78fd366073"
 metafile = true
