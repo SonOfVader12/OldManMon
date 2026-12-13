@@ -312,6 +312,11 @@ hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
 metafile = true
 
 [[files]]
+file = "mods/gooeylibs.pw.toml"
+hash = "e9f750a958b5123ec672761d0b6ebc14f84a0ba1421a5800b28cc706efbe596f"
+metafile = true
+
+[[files]]
 file = "mods/guard-villagers-(fabricquilt).pw.toml"
 hash = "4502b6661d0281b5a3d44138ab4e06c3c5dc2838f93037d29d2cd6136d99a1f2"
 metafile = true
