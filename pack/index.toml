@@ -117,6 +117,11 @@ hash = "5a04bf48e9cce03c59de16d39fa2e1fcfd4a64888170e024a9d565ec39ca56ac"
 metafile = true
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "fd26bc20d42bbfe70f7043828590036224064406eecec6fa130058c2add97404"
+metafile = true
+
+[[files]]
 file = "mods/boat-item-view.pw.toml"
 hash = "c5833c66008b22b8cdcbc719300e34f9e29a14f5c67789c0498451448ab40296"
 metafile = true
@@ -172,6 +177,11 @@ hash = "b546e56d55f6292eca527fee5a5736e925f355503d6f43f298a4b25523d8046b"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-pasture-loot.pw.toml"
+hash = "fe8d49fea199638a0170372cebb38c102b9d87c97aedd69c573a66c2edd323be"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-shiny-days.pw.toml"
 hash = "b8ee1ba3d723a48df44b29aeb2fe93a0a612e0db05e113fd31889b7da33e92d8"
 metafile = true
@@ -219,6 +229,11 @@ metafile = true
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "cd36c4dfe665aef808b84f2de77b052190774b8ad4cd2c482136af73b61359db"
+metafile = true
+
+[[files]]
+file = "mods/custom-starters-menu.pw.toml"
+hash = "eca16b17c4cbdd7a7453198a72c215a2b01495135f40b3c86f9d049f611eaeb8"
 metafile = true
 
 [[files]]
@@ -289,6 +304,11 @@ metafile = true
 [[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "238b3ceb4214a682480ce00eefae5d34efa299ff6ff667e4b2f2ed503c6e76ee"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "cbeb48d7af1bcb06af49d2b1d443929dc144cd36922006a6a66f3e1d0777cc5c"
 metafile = true
 
 [[files]]
@@ -417,6 +437,11 @@ hash = "2e2c1b47b513663871e71c89a699c66ac9fcc97633f007ed064ce4410f220f5a"
 metafile = true
 
 [[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "f89967ea9150d6e5371057dc31fc8b8180c79808410ee6318088fcf78a16f58f"
+metafile = true
+
+[[files]]
 file = "mods/polymorph.pw.toml"
 hash = "ad447a2dd2f75a48a4bea59bc2d709a9af427aa7583fede93c8b864a0fe0ac88"
 metafile = true
@@ -444,6 +469,16 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "e0a1d9bf5386206f3c652c9d422405519110de7c4ab7f9271f4cb355b785e6ae"
+metafile = true
+
+[[files]]
+file = "mods/simply-swords.pw.toml"
+hash = "e21c031845dcc1a21186d278be5f51f9b901b23da9661a227d8f38b27a92f340"
+metafile = true
+
+[[files]]
+file = "mods/simply-tooltips.pw.toml"
+hash = "e2319f2f3adf72a80c5af8f7eea1986424478d31e0970707f17701d397faaa1f"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "Custom Starters Menu - Cobblemon"
+filename = "csm-2.5+1.7.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MpQJyJ1S/versions/QopE1B2U/csm-2.5%2B1.7.3.jar"
+hash-format = "sha512"
+hash = "667195adb2885d0876656519c582acd054f4552863200783b10c2d23fdb15e11c7148e3c0ffc845419fb427ca07f03a971b16fba339e659e74b9547d8074c1a6"
+
+[update]
+[update.modrinth]
+mod-id = "MpQJyJ1S"
+version = "QopE1B2U"
