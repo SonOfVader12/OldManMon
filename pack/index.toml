@@ -77,11 +77,6 @@ hash = "1440c92170eb9b13782bbcf6dcdefa18b667e0b49886d5f3a1de8727045af2b9"
 metafile = true
 
 [[files]]
-file = "mods/accessories.pw.toml"
-hash = "ba7432aebc67e37b6adc4ccd296599dc0fd383f55d2026e79d3f7bb28fc2a89f"
-metafile = true
-
-[[files]]
 file = "mods/animal_feeding_trough.pw.toml"
 hash = "36b311ab2c828ad8c490b539ae0cffdac8438be7c997a71a1c782af924114c15"
 metafile = true
