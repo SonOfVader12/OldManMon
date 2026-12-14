@@ -117,11 +117,6 @@ hash = "5a04bf48e9cce03c59de16d39fa2e1fcfd4a64888170e024a9d565ec39ca56ac"
 metafile = true
 
 [[files]]
-file = "mods/better-combat.pw.toml"
-hash = "fd26bc20d42bbfe70f7043828590036224064406eecec6fa130058c2add97404"
-metafile = true
-
-[[files]]
 file = "mods/boat-item-view.pw.toml"
 hash = "c5833c66008b22b8cdcbc719300e34f9e29a14f5c67789c0498451448ab40296"
 metafile = true
@@ -474,16 +469,6 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "e0a1d9bf5386206f3c652c9d422405519110de7c4ab7f9271f4cb355b785e6ae"
-metafile = true
-
-[[files]]
-file = "mods/simply-swords.pw.toml"
-hash = "e21c031845dcc1a21186d278be5f51f9b901b23da9661a227d8f38b27a92f340"
-metafile = true
-
-[[files]]
-file = "mods/simply-tooltips.pw.toml"
-hash = "739e9481ac5b7bf689976a29a7569cd26d7c80d9d18338dc8ed073e8c7309b6f"
 metafile = true
 
 [[files]]
